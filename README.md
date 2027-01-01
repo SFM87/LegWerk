@@ -18,7 +18,7 @@ Die Links laden immer die neueste Version herunter.
 - **Arduino-Sketch (Beta):** Elektronik für ein selbstgebautes E-Dartboard.
   **Beta – noch nie an einem echten Board getestet.**
 - Neuerungen stehen in LegWerk unter **Hilfe → Neuheiten**; dort gibt es unter
-  **Hilfe → Herunterladen** auch diese Downloads.
+  **Hilfe → Update** diese Downloads und den Hinweis, ob es eine neuere Version gibt.
 
 Systemvoraussetzung: Windows 10 oder 11 (64 Bit).
 

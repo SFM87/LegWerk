@@ -21,3 +21,16 @@ Die Links laden immer die neueste Version herunter.
   **Hilfe → Herunterladen** auch diese Downloads.
 
 Systemvoraussetzung: Windows 10 oder 11 (64 Bit).
+
+## Windows warnt beim Download oder Start?
+
+LegWerk ist ein Hobbyprojekt ohne gekauftes Hersteller-Zertifikat. Deshalb warnen Browser und
+Windows bei jeder neuen Version, dass die Datei „unbekannt“ oder „unsicher“ sei – das ist
+normal und liegt nicht am Programm.
+
+- **Beim Download:** In Edge bei der Meldung auf **…** → **Behalten** → **Mehr anzeigen** →
+  **Trotzdem behalten**; in Chrome **Trotzdem herunterladen**.
+- **Beim ersten Start** („Der Computer wurde durch Windows geschützt“): **Weitere
+  Informationen** → **Trotzdem ausführen**. Das ist je Version nur einmal nötig.
+- Danach LegWerk **einmal starten** – erst dann öffnen die Links „In LegWerk beitreten“ aus
+  Discord dein LegWerk.
